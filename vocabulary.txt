@@ -1,0 +1,16 @@
+# Names and words Soundly should spell exactly like this. One per line. Lines starting with # are ignored.
+# If Soundly keeps mishearing a name, add a colon and what it hears, e.g.  Claude Code: cloud code, claud code
+# Restart Soundly after changing this file.
+# Replace this example list with the names YOU use (tools, companies, people).
+Soundly
+Claude
+Claude Code: cloud code, claud code, clawed code, clod code
+ChatGPT
+VS Code
+Gmail
+LinkedIn
+GitHub
+Notion
+Ollama
+Supabase
+n8n

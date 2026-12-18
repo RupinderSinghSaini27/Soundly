@@ -1,0 +1,12 @@
+faster-whisper==1.2.1
+ctranslate2==4.9.0
+av<19  # av 19 removed an option faster-whisper 1.2.1 still uses
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*
+sounddevice==0.5.6
+numpy
+pynput==1.8.2
+pyperclip==1.11.0
+pystray==0.19.5
+pillow
+kokoro-onnx==0.4.7  # optional: Talk back voice; model files go in models/ (see README)

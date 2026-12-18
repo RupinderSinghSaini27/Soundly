@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+__pycache__/
+
+# Personal data: never share these
+dictations.log
+soundly.log
+talkback_hook.log
+recordings/
+settings.json
+
+# Large model files: download them yourself (see README)
+models/
